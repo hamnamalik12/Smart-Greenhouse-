@@ -1,9 +1,9 @@
 #define BLYNK_PRINT Serial
 
 // ----------- BLYNK ------------------
-#define BLYNK_TEMPLATE_NAME "IoT Greenhouse"
-#define BLYNK_TEMPLATE_ID "TMPL60tus-gbc"
-#define BLYNK_AUTH_TOKEN "mcRAmvpZiQXLYMgdUdMvXjIQctJA4a_L"
+#define BLYNK_TEMPLATE_NAME "EnterCustomName"
+#define BLYNK_TEMPLATE_ID "EnterCustomTemplateID"
+#define BLYNK_AUTH_TOKEN "EnterCustomAuthToken"
 
 #include <WiFi.h>
 #include <HTTPClient.h>
@@ -11,11 +11,11 @@
 #include "DHT.h"
 
 // ----------- WIFI -------------------
-char ssid[] = "Hamna";
-char pass[] = "11223344";
+char ssid[] = "WiFiName";
+char pass[] = "Password";
 
 // ----------- THINGSPEAK -------------
-String thingSpeakAPI = "NGR1A0TRG7D0RNHI";
+String thingSpeakAPI = "EnterCustomAPI";
 const char* thingSpeakServer = "http://api.thingspeak.com/update";
 
 // ----------- SENSORS ----------------
